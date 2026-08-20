@@ -1,0 +1,8 @@
+Engineering Guidelines
+
+Engineering teams use Git for source-code version control.
+
+Production changes require code review and approval.
+
+Engineering documentation is restricted to Engineering
+and Admin roles.

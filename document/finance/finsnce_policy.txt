@@ -1,0 +1,8 @@
+Financial Policy
+
+Finance documents contain confidential financial information.
+
+Monthly expense reports are prepared by the Finance team.
+
+Access to confidential finance information is restricted
+to Finance and Admin roles.

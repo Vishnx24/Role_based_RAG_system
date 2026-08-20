@@ -1,0 +1,160 @@
+ACME TECHNOLOGIES
+FINANCE AND FINANCIAL CONTROL POLICY
+Version 2026
+
+==================================================
+1. PURPOSE
+==================================================
+
+This document defines financial management,
+budgeting, expense management, purchasing,
+reimbursement, reporting, and financial control
+procedures.
+
+==================================================
+2. BUDGET MANAGEMENT
+==================================================
+
+Each department may receive an approved annual budget.
+
+Department managers are responsible for monitoring
+their spending.
+
+Expenses should remain within approved budgets.
+
+Additional spending may require Finance approval.
+
+==================================================
+3. EXPENSE CLAIMS
+==================================================
+
+Employees requesting reimbursement must submit:
+
+- Expense description
+- Date
+- Amount
+- Business purpose
+- Receipt
+- Manager approval
+
+Incomplete claims may be rejected.
+
+==================================================
+4. TRAVEL EXPENSES
+==================================================
+
+Business travel expenses may include approved:
+
+- Transportation
+- Accommodation
+- Meals
+- Local travel
+- Business communication
+
+Travel must comply with the company travel policy.
+
+==================================================
+5. PROCUREMENT
+==================================================
+
+Purchases above predefined limits may require
+additional approval.
+
+Procurement should obtain appropriate quotations
+when required.
+
+==================================================
+6. FINANCIAL REPORTING
+==================================================
+
+Finance prepares periodic financial reports.
+
+Reports may include:
+
+Revenue
+Expenses
+Budget utilization
+Cash flow
+Accounts receivable
+Accounts payable
+
+==================================================
+7. CONFIDENTIAL INFORMATION
+==================================================
+
+Financial information may contain confidential
+business information.
+
+Access must be restricted to authorized Finance
+employees and management.
+
+==================================================
+8. AUDIT
+==================================================
+
+Financial transactions may be reviewed through
+internal or external audits.
+
+Employees must provide accurate documentation
+when requested by authorized auditors.
+
+==================================================
+9. FRAUD PREVENTION
+==================================================
+
+Employees must not manipulate financial records,
+submit false expenses, or create unauthorized
+transactions.
+
+Suspected financial fraud must be reported through
+approved reporting channels.
+
+==================================================
+10. APPROVAL PROCESS
+==================================================
+
+Financial approvals may depend on transaction value,
+department, budget availability, and management
+authorization.
+
+==================================================
+11. ACCESS CONTROL
+==================================================
+
+Finance systems must use appropriate access controls.
+
+Finance information must not be shared with employees
+who do not have a legitimate business requirement.
+
+==================================================
+12. RECORD RETENTION
+==================================================
+
+Financial records must be retained according to
+company policy and applicable requirements.
+
+==================================================
+13. FINANCIAL SECURITY
+==================================================
+
+Finance employees must protect financial credentials,
+reports, payment information, and accounting systems.
+
+==================================================
+14. MONTHLY REVIEW
+==================================================
+
+Finance performs monthly reviews of department
+spending and budget utilization.
+
+Significant deviations may require management review.
+
+==================================================
+15. YEAR-END PROCESS
+==================================================
+
+At the end of the financial year, Finance coordinates
+closing activities, reporting, reconciliation, and
+audit preparation.
+
+END OF FINANCE DOCUMENT

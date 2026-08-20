@@ -1,0 +1,212 @@
+ACME TECHNOLOGIES PRIVATE LIMITED
+COMPANY HANDBOOK
+Version: 2026.1
+
+==================================================
+1. COMPANY OVERVIEW
+==================================================
+
+ACME Technologies Private Limited is a technology
+company providing software development, artificial
+intelligence, cloud computing, cybersecurity, and
+data analytics solutions.
+
+The company operates through multiple departments
+including Human Resources, Finance, Engineering,
+Sales, Operations, Information Technology, and
+Administration.
+
+The objective of this handbook is to provide employees
+with general information about the company, workplace
+expectations, organizational procedures, communication
+standards, and employee responsibilities.
+
+==================================================
+2. WORKING HOURS
+==================================================
+
+The standard working hours are 9:00 AM to 6:00 PM,
+Monday through Friday.
+
+Employees are expected to arrive on time and complete
+their assigned responsibilities during working hours.
+
+Different departments may operate different schedules
+depending on operational requirements.
+
+Engineering and IT teams may occasionally work outside
+standard business hours during production deployments,
+maintenance activities, or emergency incidents.
+
+==================================================
+3. WORK FROM HOME
+==================================================
+
+Employees may be permitted to work remotely depending
+on their role, team requirements, project requirements,
+and manager approval.
+
+Employees working remotely must:
+
+1. Maintain a stable internet connection.
+2. Protect company devices.
+3. Avoid accessing confidential information from
+   public computers.
+4. Use company-approved communication tools.
+5. Follow all information-security requirements.
+
+==================================================
+4. EMPLOYEE RESPONSIBILITIES
+==================================================
+
+Every employee is responsible for protecting company
+resources and information.
+
+Employees must not:
+
+- Share passwords.
+- Share confidential documents with unauthorized people.
+- Install unauthorized software on company devices.
+- Use company accounts for illegal activities.
+- Attempt to bypass security controls.
+- Access systems without authorization.
+
+Employees should immediately report suspicious emails,
+security incidents, lost devices, and unauthorized
+access attempts to the IT or Security team.
+
+==================================================
+5. COMMUNICATION
+==================================================
+
+Employees should use official communication channels
+for business-related communication.
+
+Email should be used for formal communication.
+
+Internal messaging systems may be used for quick
+communication.
+
+Employees should communicate respectfully with
+colleagues, customers, vendors, and management.
+
+==================================================
+6. INFORMATION SECURITY
+==================================================
+
+Company information must be classified according to
+its sensitivity.
+
+Information categories include:
+
+PUBLIC
+INTERNAL
+CONFIDENTIAL
+RESTRICTED
+
+Public information may be shared externally when
+approved.
+
+Internal information is intended for employees.
+
+Confidential information should only be accessed by
+authorized employees.
+
+Restricted information requires additional approval.
+
+==================================================
+7. PASSWORD SECURITY
+==================================================
+
+Employees must use strong passwords.
+
+Passwords must not be shared with other employees.
+
+Multi-factor authentication should be enabled whenever
+available.
+
+Employees should immediately report suspected account
+compromise.
+
+==================================================
+8. COMPANY DEVICES
+==================================================
+
+Company laptops, desktops, mobile devices, and other
+equipment are provided for business purposes.
+
+Employees are responsible for protecting company
+equipment.
+
+Devices should be locked when unattended.
+
+Lost or stolen devices must be reported immediately.
+
+==================================================
+9. LEAVE
+==================================================
+
+Employees should submit leave requests through the
+approved HR system.
+
+Leave approval depends on employee eligibility,
+available leave balance, project requirements, and
+manager approval.
+
+==================================================
+10. PERFORMANCE
+==================================================
+
+Employee performance may be evaluated periodically.
+
+Performance evaluation can consider:
+
+- Work quality
+- Productivity
+- Technical skills
+- Communication
+- Teamwork
+- Attendance
+- Leadership
+- Project contribution
+
+==================================================
+11. PROFESSIONAL CONDUCT
+==================================================
+
+Employees must maintain professional behavior.
+
+Harassment, discrimination, threats, violence, and
+misuse of company resources are prohibited.
+
+==================================================
+12. DATA PROTECTION
+==================================================
+
+Employees must protect customer and company data.
+
+Sensitive information should not be copied to personal
+storage systems without authorization.
+
+==================================================
+13. BUSINESS CONTINUITY
+==================================================
+
+Employees may be required to support business
+continuity procedures during emergencies.
+
+Critical teams must maintain documented recovery
+procedures.
+
+==================================================
+14. POLICY CHANGES
+==================================================
+
+Company policies may be updated when business,
+regulatory, security, or operational requirements
+change.
+
+Employees are responsible for reviewing important
+policy updates.
+
+END OF DOCUMENT

@@ -1,8 +1,194 @@
-Engineering Guidelines
+ACME TECHNOLOGIES
+ENGINEERING HANDBOOK
+Version 2026
 
-Engineering teams use Git for source-code version control.
+==================================================
+1. ENGINEERING ORGANIZATION
+==================================================
 
-Production changes require code review and approval.
+The Engineering department develops, maintains,
+tests, deploys, and supports company software systems.
 
-Engineering documentation is restricted to Engineering
-and Admin roles.
+Engineering teams may include:
+
+Software Engineering
+AI Engineering
+Data Engineering
+DevOps
+Cloud Engineering
+QA
+Cybersecurity
+
+==================================================
+2. SOFTWARE DEVELOPMENT
+==================================================
+
+Software should be developed according to approved
+engineering standards.
+
+Development activities include:
+
+Requirements
+Design
+Implementation
+Testing
+Code Review
+Deployment
+Monitoring
+Maintenance
+
+==================================================
+3. VERSION CONTROL
+==================================================
+
+Engineering teams use Git-based version control.
+
+Developers should create branches for feature
+development and bug fixes.
+
+Changes should be reviewed before merging into
+protected branches.
+
+==================================================
+4. CODE REVIEW
+==================================================
+
+Code reviews should evaluate:
+
+Correctness
+Security
+Performance
+Maintainability
+Testing
+Documentation
+
+==================================================
+5. TESTING
+==================================================
+
+Software should be tested before production release.
+
+Testing may include:
+
+Unit testing
+Integration testing
+System testing
+Performance testing
+Security testing
+User acceptance testing
+
+==================================================
+6. DEPLOYMENT
+==================================================
+
+Production deployments require appropriate approval.
+
+Deployment procedures should include rollback plans.
+
+==================================================
+7. INCIDENT MANAGEMENT
+==================================================
+
+Production incidents must be recorded and investigated.
+
+Critical incidents should be escalated to the
+appropriate technical and management teams.
+
+==================================================
+8. CLOUD SECURITY
+==================================================
+
+Cloud resources must use appropriate identity and
+access management.
+
+Credentials must not be stored directly in source code.
+
+==================================================
+9. API SECURITY
+==================================================
+
+APIs should use authentication and authorization where
+required.
+
+Input validation must be implemented.
+
+Sensitive information must not be unnecessarily
+returned through APIs.
+
+==================================================
+10. ARTIFICIAL INTELLIGENCE SYSTEMS
+==================================================
+
+AI systems should be evaluated for:
+
+Accuracy
+Reliability
+Security
+Bias
+Privacy
+Hallucination
+Prompt injection
+
+==================================================
+11. DATA MANAGEMENT
+==================================================
+
+Engineering teams must protect production data.
+
+Development environments should avoid using sensitive
+production data unless explicitly authorized.
+
+==================================================
+12. DOCUMENTATION
+==================================================
+
+Important systems should have documentation covering:
+
+Architecture
+Installation
+Configuration
+Deployment
+Monitoring
+Troubleshooting
+Security
+
+==================================================
+13. CHANGE MANAGEMENT
+==================================================
+
+Significant production changes should follow an
+approved change-management process.
+
+==================================================
+14. BACKUP
+==================================================
+
+Critical systems should maintain appropriate backups.
+
+Backup restoration should be tested periodically.
+
+==================================================
+15. DISASTER RECOVERY
+==================================================
+
+Engineering teams should maintain recovery procedures
+for critical services.
+
+==================================================
+16. SECURITY TESTING
+==================================================
+
+Security testing may include vulnerability assessment,
+dependency scanning, authentication testing, and
+authorization testing.
+
+==================================================
+17. PRODUCTION ACCESS
+==================================================
+
+Production access must be restricted to authorized
+personnel.
+
+Access should follow the principle of least privilege.
+
+END OF ENGINEERING DOCUMENT

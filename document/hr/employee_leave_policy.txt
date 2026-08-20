@@ -1,9 +1,198 @@
-Employee Leave Policy
+ACME TECHNOLOGIES
+HUMAN RESOURCES EMPLOYEE HANDBOOK
+Version 2026
 
-Employees receive 12 casual leave days per year.
+==================================================
+1. HUMAN RESOURCES
+==================================================
 
-Leave requests should be submitted through the HR portal.
+The Human Resources department manages employee
+recruitment, onboarding, employee records, leave,
+attendance, performance management, training,
+employee relations, and separation procedures.
 
-Managers approve requests according to team availability.
+==================================================
+2. EMPLOYEE ONBOARDING
+==================================================
 
-This document is restricted to HR and Admin roles.
+New employees must complete the onboarding process.
+
+The onboarding process includes:
+
+1. Identity verification
+2. Employment documentation
+3. Policy acknowledgement
+4. Company account creation
+5. Device allocation
+6. Security training
+7. Department orientation
+8. Manager introduction
+
+==================================================
+3. ATTENDANCE
+==================================================
+
+Employees are expected to maintain regular attendance.
+
+Late arrival should be communicated to the manager.
+
+Repeated attendance problems may result in a formal
+performance discussion.
+
+==================================================
+4. CASUAL LEAVE
+==================================================
+
+Eligible employees receive 12 casual leave days per
+calendar year.
+
+Casual leave should normally be requested before the
+planned absence.
+
+Emergency leave may be requested when advance notice
+is not possible.
+
+==================================================
+5. SICK LEAVE
+==================================================
+
+Employees may request sick leave when they are unable
+to work due to illness.
+
+Supporting documentation may be requested according
+to company policy.
+
+==================================================
+6. ANNUAL LEAVE
+==================================================
+
+Annual leave eligibility depends on employment
+classification and company policy.
+
+Employees should plan annual leave in advance.
+
+Managers should consider project deadlines and team
+availability when approving leave.
+
+==================================================
+7. MATERNITY AND PARENTAL LEAVE
+==================================================
+
+Eligible employees may receive maternity or parental
+leave according to applicable company policy and
+local regulations.
+
+Employees should contact HR for the applicable
+procedure and documentation.
+
+==================================================
+8. PERFORMANCE REVIEW
+==================================================
+
+Performance reviews may occur annually or according
+to department requirements.
+
+Evaluation criteria may include:
+
+Technical performance
+Project delivery
+Communication
+Teamwork
+Problem solving
+Leadership
+Professional behavior
+
+==================================================
+9. PROMOTION
+==================================================
+
+Promotion decisions may consider:
+
+- Performance history
+- Technical capability
+- Leadership
+- Business contribution
+- Role requirements
+- Available positions
+
+Promotion decisions are subject to management and HR
+approval.
+
+==================================================
+10. TRAINING
+==================================================
+
+The company may provide technical and professional
+training.
+
+Employees may participate in:
+
+- AI training
+- Cloud training
+- Cybersecurity training
+- Software development training
+- Leadership programs
+- Communication programs
+
+==================================================
+11. EMPLOYEE RECORDS
+==================================================
+
+HR maintains employee records including employment
+documentation, attendance information, performance
+records, and other authorized information.
+
+HR records must only be accessed by authorized
+personnel.
+
+==================================================
+12. CONFIDENTIALITY
+==================================================
+
+Employee information is confidential.
+
+HR employees must not disclose employee records to
+unauthorized individuals.
+
+==================================================
+13. GRIEVANCES
+==================================================
+
+Employees may raise workplace concerns through the
+official HR grievance process.
+
+HR will review complaints according to company
+procedures.
+
+==================================================
+14. RESIGNATION
+==================================================
+
+Employees intending to resign must submit an official
+resignation according to their employment agreement.
+
+HR coordinates the exit process.
+
+==================================================
+15. EXIT PROCESS
+==================================================
+
+The exit process may include:
+
+1. Resignation confirmation
+2. Notice-period processing
+3. Knowledge transfer
+4. Company asset return
+5. Account deactivation
+6. Final documentation
+
+==================================================
+16. HR DATA SECURITY
+==================================================
+
+HR systems contain sensitive employee information.
+
+Access is restricted to authorized HR and Admin
+personnel.
+
+END OF HR DOCUMENT
